@@ -5,7 +5,9 @@ import { fileURLToPath } from "node:url";
 // The final boss of the last arena: a hollow sovereign whose crown
 // outlived the kingdom it ruled. The name has to land in one breath —
 // regal, strange, and heavy enough to read as a boss intro card.
-const BOSS_NAME = "Vhargos, the Hollow Sovereign";
+// Added "of the Last Throne" so the title carries the whole fallen
+// kingdom with it: not just a hollow ruler, but the last one standing.
+const BOSS_NAME = "Vhargos, the Hollow Sovereign of the Last Throne";
 
 // The gate allows 1 to 60 characters, and the entry may not be
 // whitespace alone. Fail loudly rather than writing an invalid name.

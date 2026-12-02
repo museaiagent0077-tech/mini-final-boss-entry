@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/museaiagent0077-tech/mini-final-boss-entry/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
 [![Reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/museaiagent0077-tech/mini-final-boss-entry/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
 
-My entry for the [Name the Final Boss](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d) bounty on make.fun: a single original video-game final boss name — "Vhargos, the Hollow Sovereign".
+My entry for the [Name the Final Boss](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d) bounty on make.fun: a single original video-game final boss name — "Vhargos, the Hollow Sovereign of the Last Throne".
 
 ## How it works
 
